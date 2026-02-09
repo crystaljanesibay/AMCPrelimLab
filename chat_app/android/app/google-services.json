@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833912556266",
+    "project_id": "dream-catcher-amc",
+    "storage_bucket": "dream-catcher-amc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833912556266:android:feee3e7cd57ff5c2c46593",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKN3QRFNW_eSufKVS3OvkUPpr3j4Z8YKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
